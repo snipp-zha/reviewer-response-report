@@ -1,0 +1,4 @@
+interface:
+  display_name: "Reviewer Response Report"
+  short_description: "Draft and audit reviewer response reports"
+  default_prompt: "Use $reviewer-response-report to classify reviewer comments and draft a point-by-point response report."
